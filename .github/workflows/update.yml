@@ -1,0 +1,21 @@
+name: Update figures
+on:
+  repository_dispatch:
+    types: [update-figures]
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Save figures
+        env:
+          PAYLOAD: ${{ toJson(github.event.client_payload) }}
+        run: printf '%s' "$PAYLOAD" > yamaan-figures.json
+      - name: Commit only if changed
+        run: |
+          git config user.name "yamaan-bot"
+          git config user.email "yamaan-bot@users.noreply.github.com"
+          git add yamaan-figures.json
+          git diff --cached --quiet || (git commit -m "Update figures" && git push)
