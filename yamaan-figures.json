@@ -1,6 +1,220 @@
 {
-  "births": 341281,
-  "people": 681762,
-  "population": 18345772,
-  "services": 3111401
+  "hss": [
+    {
+      "icon": "Check",
+      "metric_id": "hss_facilities",
+      "metric_value": "854",
+      "sort_order": 0,
+      "title_ar": "مرفقًا صحيًا وصلنا إليه عبر برامج التمويل الصحي",
+      "title_en": "health facilities reached through health financing programmes"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "hss_rehab",
+      "metric_value": "69",
+      "sort_order": 1,
+      "title_ar": "مرفقًا صحيًا أُعيد تأهيلها وتجهيزها",
+      "title_en": "health facilities rehabilitated and equipped"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "hss_trained",
+      "metric_value": "9,000+",
+      "sort_order": 2,
+      "title_ar": "من الكوادر الصحية جرى تدريبهم",
+      "title_en": "health professionals trained"
+    }
+  ],
+  "humanitarian": [
+    {
+      "icon": "Check",
+      "metric_id": "hum_campaigns",
+      "metric_value": "24",
+      "sort_order": 0,
+      "title_ar": "حملة لمكافحة الأوبئة ونواقل الأمراض",
+      "title_en": "epidemic and vector-control campaigns"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "hum_households",
+      "metric_value": "227K",
+      "sort_order": 1,
+      "title_ar": "أسرة استفادت من أنشطة مكافحة نواقل الأمراض",
+      "title_en": "households reached through vector-control activities"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "hum_chronic",
+      "metric_value": "9,141",
+      "sort_order": 2,
+      "title_ar": "مريض مصاب بأمراض مزمنة حصلوا على الأدوية والدعم الصحي اللازم",
+      "title_en": "patients with chronic diseases supported"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "hum_dialysis",
+      "metric_value": "15K",
+      "sort_order": 3,
+      "title_ar": "جلسة غسيل كلوي تم دعمها",
+      "title_en": "kidney dialysis sessions supported"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "hum_relief",
+      "metric_value": "19K",
+      "sort_order": 4,
+      "title_ar": "شخص وصلتهم مساعدات إغاثية طارئة",
+      "title_en": "people reached with emergency relief assistance"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "hum_traps",
+      "metric_value": "4K",
+      "sort_order": 5,
+      "title_ar": "مصيدة بعوض منتجة محليًا تم توزيعها",
+      "title_en": "locally produced mosquito traps distributed"
+    }
+  ],
+  "main_page": [
+    {
+      "icon": "MedicalTeam",
+      "metric_id": "ebr25p8c3k",
+      "metric_value": "682K",
+      "sort_order": 0,
+      "title_ar": "شخص استفادوا مباشرة من الخدمات الصحية المقدمة",
+      "title_en": "People directly reached with health services"
+    },
+    {
+      "icon": "SafeBirth",
+      "metric_id": "5rfn48ticc",
+      "metric_value": "341K",
+      "sort_order": 1,
+      "title_ar": "طفلاً وُلدوا بأمان بدعم من يمان",
+      "title_en": "Babies delivered safely with Yamaan's support"
+    },
+    {
+      "icon": "NationwideReach",
+      "metric_id": "cs93cashiu",
+      "metric_value": "18.3M+",
+      "sort_order": 2,
+      "title_ar": "شخص يستفيدون من الأنظمة والخدمات الصحية التي تدعمها يمان",
+      "title_en": "People Benefiting from Yamaan-Supported Health Systems"
+    },
+    {
+      "icon": "CommunityReach",
+      "metric_id": "pnu1jm2l0n",
+      "metric_value": "3.4M+",
+      "sort_order": 3,
+      "title_ar": "شخصاً تم الوصول إليهم عبر التوعية الصحية وتغيير السلوك",
+      "title_en": "people reached through health communication and behaviour change"
+    },
+    {
+      "icon": "Baby",
+      "metric_id": "90760p94s0",
+      "metric_value": "3.11M",
+      "sort_order": 4,
+      "title_ar": "خدمة لرعاية الأمهات والمواليد",
+      "title_en": "Services caring for mothers and newborns"
+    }
+  ],
+  "mnrh": [
+    {
+      "icon": "Check",
+      "metric_id": "mnrh_vouchers",
+      "metric_value": "671K",
+      "sort_order": 0,
+      "title_ar": "قسيمة صحية وُزّعت على النساء الفقيرات",
+      "title_en": "health vouchers distributed to poor women"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "mnrh_safe_births",
+      "metric_value": "341K",
+      "sort_order": 1,
+      "title_ar": "ولادة آمنة تم دعمها",
+      "title_en": "safe births supported"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "mnrh_services",
+      "metric_value": "3.11M",
+      "sort_order": 2,
+      "title_ar": "خدمة صحية للأمهات تم تقديمها",
+      "title_en": "maternal health services provided"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "mnrh_graduates",
+      "metric_value": "1,143",
+      "sort_order": 3,
+      "title_ar": "خريجًا وخريجة من برامج دبلوم القبالة ورعاية التوليد الطارئة المدعومة من مؤسسة يمان",
+      "title_en": "graduates from Yamaan-supported Midwifery and EmONC diploma programmes"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "mnrh_facilities",
+      "metric_value": "854",
+      "sort_order": 4,
+      "title_ar": "مرفقًا صحيًا تلقوا الدعم عبر برامج التمويل والقسائم الصحية",
+      "title_en": "Health Facility Financing through PBF & Voucher Programmes"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "mnrh_women",
+      "metric_value": "501K",
+      "sort_order": 5,
+      "title_ar": "امرأة استفدن مباشرة من قسائم خدمات صحة الأم والوليد",
+      "title_en": "women directly supported through maternal and newborn health vouchers"
+    }
+  ],
+  "social-marketing": [
+    {
+      "icon": "Check",
+      "metric_id": "sm_years",
+      "metric_value": "14+",
+      "sort_order": 0,
+      "title_ar": "عاماً من الريادة في التسويق الاجتماعي في اليمن ومنطقة الشرق الأوسط وشمال أفريقيا",
+      "title_en": "years pioneering social marketing in Yemen and the MENA region"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "sm_bcc",
+      "metric_value": "3.4M+",
+      "sort_order": 1,
+      "title_ar": "شخص استفادوا من برامج التوعية الصحية والتثقيف المجتمعي وتغيير السلوك",
+      "title_en": "people reached through health communication and behaviour change"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "sm_epidemic_households",
+      "metric_value": "227K",
+      "sort_order": 2,
+      "title_ar": "أسرة تلقت الدعم والرعاية ضمن جهود الاستجابة للأوبئة",
+      "title_en": "households reached in epidemic response"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "sm_traps",
+      "metric_value": "4K",
+      "sort_order": 3,
+      "title_ar": "مصيدة بعوض منتجة محليًا",
+      "title_en": "locally produced mosquito traps distributed"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "sm_nationwide",
+      "metric_value": "",
+      "sort_order": 4,
+      "title_ar": "تغطية شاملة على مستوى البلاد عبر الإعلام ومركز الاتصال والشبكات المجتمعية",
+      "title_en": "Nationwide reach through media, contact centre, and community networks"
+    },
+    {
+      "icon": "Check",
+      "metric_id": "sm_mnh_services",
+      "metric_value": "3.11M+",
+      "sort_order": 5,
+      "title_ar": "خدمة لصحة الأم",
+      "title_en": "Maternal Health Services Delivered"
+    }
+  ]
 }
