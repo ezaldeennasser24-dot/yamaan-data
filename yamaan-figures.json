@@ -39,6 +39,14 @@
       "metric_value": "3.11M",
       "icon": "Baby",
       "sort_order": 4
+    },
+    {
+      "metric_id": "hf7q2kx9vd",
+      "title_en": "Health facilities supported by Yamaan",
+      "title_ar": "مرفقاً صحياً تم دعمه",
+      "metric_value": "925",
+      "icon": "Check",
+      "sort_order": 5
     }
   ],
   "social-marketing": [
